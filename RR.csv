@@ -1,0 +1,360 @@
+Track,Position,No,Driver,Team,Starting Grid,Laps,Points,Set Fastest Lap,Time/Retired_sec,Fastest Lap Time_sec
+Australia,1,4,Lando Norris,McLaren Mercedes,1,57,25,Yes,,82.167
+Australia,2,1,Max Verstappen,Red Bull Racing Honda RBPT,3,57,18,No,0.895,83.081
+Australia,3,63,George Russell,Mercedes,4,57,15,No,8.481,85.065
+Australia,4,12,Kimi Antonelli,Mercedes,16,57,12,No,10.135,84.901
+Australia,5,23,Alexander Albon,Williams Mercedes,6,57,10,No,12.773,84.597
+Australia,6,18,Lance Stroll,Aston Martin Aramco Mercedes,13,57,8,No,17.413,85.538
+Australia,7,27,Nico Hulkenberg,Kick Sauber Ferrari,17,57,6,No,18.423,85.243
+Australia,8,16,Charles Leclerc,Ferrari,7,57,4,No,19.826,85.271
+Australia,9,81,Oscar Piastri,McLaren Mercedes,2,57,2,No,20.448,83.242
+Australia,10,44,Lewis Hamilton,Ferrari,8,57,1,No,22.473,84.218
+Australia,11,10,Pierre Gasly,Alpine Renault,9,57,0,No,26.502,85.02
+Australia,12,22,Yuki Tsunoda,Racing Bulls Honda RBPT,5,57,0,No,29.884,84.194
+Australia,13,31,Esteban Ocon,Haas Ferrari,19,57,0,No,33.161,86.764
+Australia,14,87,Oliver Bearman,Haas Ferrari,20,57,0,No,40.351,87.603
+Australia,NC,30,Liam Lawson,Red Bull Racing Honda RBPT,18,46,0,No,,82.97
+Australia,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,15,45,0,No,,84.192
+Australia,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,12,32,0,No,,88.819
+Australia,NC,55,Carlos Sainz,Williams Mercedes,10,0,0,No,,
+Australia,NC,7,Jack Doohan,Alpine Renault,14,0,0,No,,
+Australia,NC,6,Isack Hadjar,Racing Bulls Honda RBPT,11,0,0,No,,
+China,1,81,Oscar Piastri,McLaren Mercedes,1,56,25,No,,95.52
+China,2,4,Lando Norris,McLaren Mercedes,3,56,18,No,9.748,95.454
+China,3,63,George Russell,Mercedes,2,56,15,No,11.097,95.816
+China,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,56,12,No,16.656,95.488
+China,5,31,Esteban Ocon,Haas Ferrari,11,56,10,No,49.969,95.74
+China,6,12,Kimi Antonelli,Mercedes,8,56,8,No,53.748,96.046
+China,7,23,Alexander Albon,Williams Mercedes,10,56,6,No,56.321,96.254
+China,8,87,Oliver Bearman,Haas Ferrari,17,56,4,No,61.303,96.363
+China,9,18,Lance Stroll,Aston Martin Aramco Mercedes,14,56,2,No,70.204,96.044
+China,10,55,Carlos Sainz,Williams Mercedes,15,56,1,No,76.387,96.779
+China,11,6,Isack Hadjar,Racing Bulls Honda RBPT,7,56,0,No,78.875,95.868
+China,12,30,Liam Lawson,Red Bull Racing Honda RBPT,20,56,0,No,81.147,95.985
+China,13,7,Jack Doohan,Alpine Renault,18,56,0,No,88.401,96.424
+China,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,19,55,0,No,,95.874
+China,15,27,Nico Hulkenberg,Kick Sauber Ferrari,12,55,0,No,,97.275
+China,16,22,Yuki Tsunoda,Racing Bulls Honda RBPT,9,55,0,No,,95.871
+China,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,4,0,No,,99.256
+China,DQ,16,Charles Leclerc,Ferrari,6,0,0,No,,96.157
+China,DQ,44,Lewis Hamilton,Ferrari,5,0,0,Yes,,95.069
+China,DQ,10,Pierre Gasly,Alpine Renault,16,0,0,No,,96.425
+Japan,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,53,25,No,,91.041
+Japan,2,4,Lando Norris,McLaren Mercedes,2,53,18,No,1.423,91.116
+Japan,3,81,Oscar Piastri,McLaren Mercedes,3,53,15,No,2.129,91.039
+Japan,4,16,Charles Leclerc,Ferrari,4,53,12,No,16.097,91.469
+Japan,5,63,George Russell,Mercedes,5,53,10,No,17.362,91.357
+Japan,6,12,Kimi Antonelli,Mercedes,6,53,8,Yes,18.671,90.965
+Japan,7,44,Lewis Hamilton,Ferrari,8,53,6,No,29.182,91.406
+Japan,8,6,Isack Hadjar,Racing Bulls Honda RBPT,7,53,4,No,37.134,91.317
+Japan,9,23,Alexander Albon,Williams Mercedes,9,53,2,No,40.367,91.125
+Japan,10,87,Oliver Bearman,Haas Ferrari,10,53,1,No,54.529,92.006
+Japan,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,12,53,0,No,57.333,91.77
+Japan,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,14,53,0,No,58.401,91.871
+Japan,13,10,Pierre Gasly,Alpine Renault,11,53,0,No,62.122,91.82
+Japan,14,55,Carlos Sainz,Williams Mercedes,15,53,0,No,74.129,91.106
+Japan,15,7,Jack Doohan,Alpine Renault,19,53,0,No,81.314,92.685
+Japan,16,27,Nico Hulkenberg,Kick Sauber Ferrari,16,53,0,No,81.957,92.572
+Japan,17,30,Liam Lawson,Racing Bulls Honda RBPT,13,53,0,No,82.734,92.043
+Japan,18,31,Esteban Ocon,Haas Ferrari,18,53,0,No,83.438,91.967
+Japan,19,5,Gabriel Bortoleto,Kick Sauber Ferrari,17,53,0,No,83.897,92.034
+Japan,20,18,Lance Stroll,Aston Martin Aramco Mercedes,20,52,0,No,,92.052
+Bahrain,1,81,Oscar Piastri,McLaren Mercedes,1,57,25,Yes,,95.14
+Bahrain,2,63,George Russell,Mercedes,3,57,18,No,15.499,95.518
+Bahrain,3,4,Lando Norris,McLaren Mercedes,6,57,15,No,16.273,95.728
+Bahrain,4,16,Charles Leclerc,Ferrari,2,57,12,No,19.679,96.132
+Bahrain,5,44,Lewis Hamilton,Ferrari,9,57,10,No,27.993,96.235
+Bahrain,6,1,Max Verstappen,Red Bull Racing Honda RBPT,7,57,8,No,24.395,96.167
+Bahrain,7,10,Pierre Gasly,Alpine Renault,4,57,6,No,36.002,96.531
+Bahrain,8,31,Esteban Ocon,Haas Ferrari,14,57,4,No,44.244,97.098
+Bahrain,9,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,57,2,No,45.061,97.225
+Bahrain,10,87,Oliver Bearman,Haas Ferrari,20,57,1,No,47.594,97.303
+Bahrain,11,12,Kimi Antonelli,Mercedes,5,57,0,No,48.016,96.69
+Bahrain,12,23,Alexander Albon,Williams Mercedes,15,57,0,No,48.839,97.141
+Bahrain,13,6,Isack Hadjar,Racing Bulls Honda RBPT,12,57,0,No,56.314,96.952
+Bahrain,14,7,Jack Doohan,Alpine Renault,11,57,0,No,57.806,96.682
+Bahrain,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,57,0,No,60.34,97.906
+Bahrain,16,30,Liam Lawson,Racing Bulls Honda RBPT,17,57,0,No,64.435,97.38
+Bahrain,17,18,Lance Stroll,Aston Martin Aramco Mercedes,19,57,0,No,65.489,98.064
+Bahrain,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,18,57,0,No,66.872,98.006
+Bahrain,NC,55,Carlos Sainz,Williams Mercedes,8,45,0,No,,96.954
+Bahrain,DQ,27,Nico Hulkenberg,Kick Sauber Ferrari,16,0,0,No,,97.338
+Saudi Arabia,1,81,Oscar Piastri,McLaren Mercedes,2,50,25,No,,92.228
+Saudi Arabia,2,1,Max Verstappen,Red Bull Racing Honda RBPT,1,50,18,No,2.843,92.28
+Saudi Arabia,3,16,Charles Leclerc,Ferrari,4,50,15,No,8.104,92.192
+Saudi Arabia,4,4,Lando Norris,McLaren Mercedes,10,50,12,Yes,9.196,91.778
+Saudi Arabia,5,63,George Russell,Mercedes,3,50,10,No,27.236,92.893
+Saudi Arabia,6,12,Kimi Antonelli,Mercedes,5,50,8,No,34.688,92.396
+Saudi Arabia,7,44,Lewis Hamilton,Ferrari,7,50,6,No,39.073,92.6
+Saudi Arabia,8,55,Carlos Sainz,Williams Mercedes,6,50,4,No,64.63,92.466
+Saudi Arabia,9,23,Alexander Albon,Williams Mercedes,11,50,2,No,66.515,93.477
+Saudi Arabia,10,6,Isack Hadjar,Racing Bulls Honda RBPT,14,50,1,No,67.091,93.257
+Saudi Arabia,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,50,0,No,75.917,93.009
+Saudi Arabia,12,30,Liam Lawson,Racing Bulls Honda RBPT,12,50,0,No,78.451,92.998
+Saudi Arabia,13,87,Oliver Bearman,Haas Ferrari,15,50,0,No,79.194,93.238
+Saudi Arabia,14,31,Esteban Ocon,Haas Ferrari,19,50,0,No,99.723,94.309
+Saudi Arabia,15,27,Nico Hulkenberg,Kick Sauber Ferrari,18,49,0,No,,93.446
+Saudi Arabia,16,18,Lance Stroll,Aston Martin Aramco Mercedes,16,49,0,No,,92.745
+Saudi Arabia,17,7,Jack Doohan,Alpine Renault,17,49,0,No,,93.15
+Saudi Arabia,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,20,49,0,No,,94.447
+Saudi Arabia,NC,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,8,1,0,No,,
+Saudi Arabia,NC,10,Pierre Gasly,Alpine Renault,9,0,0,No,,
+Miami,1,81,Oscar Piastri,McLaren Mercedes,4,57,25,No,,89.822
+Miami,2,4,Lando Norris,McLaren Mercedes,2,57,18,Yes,4.63,89.746
+Miami,3,63,George Russell,Mercedes,5,57,15,No,37.644,90.318
+Miami,4,1,Max Verstappen,Red Bull Racing Honda RBPT,1,57,12,No,39.956,90.466
+Miami,5,23,Alexander Albon,Williams Mercedes,7,57,10,No,48.067,90.482
+Miami,6,12,Kimi Antonelli,Mercedes,3,57,8,No,55.502,90.795
+Miami,7,16,Charles Leclerc,Ferrari,8,57,6,No,57.036,90.461
+Miami,8,44,Lewis Hamilton,Ferrari,12,57,4,No,60.186,90.562
+Miami,9,55,Carlos Sainz,Williams Mercedes,6,57,2,No,60.577,90.703
+Miami,10,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,57,1,No,74.434,90.964
+Miami,11,6,Isack Hadjar,Racing Bulls Honda RBPT,11,57,0,No,74.602,90.971
+Miami,12,31,Esteban Ocon,Haas Ferrari,9,57,0,No,82.006,91.122
+Miami,13,10,Pierre Gasly,Alpine Renault,20,57,0,No,90.445,91.159
+Miami,14,27,Nico Hulkenberg,Kick Sauber Ferrari,16,56,0,No,,91.015
+Miami,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,17,56,0,No,,91.287
+Miami,16,18,Lance Stroll,Aston Martin Aramco Mercedes,18,56,0,No,,91.769
+Miami,NC,30,Liam Lawson,Racing Bulls Honda RBPT,15,36,0,No,,91.77
+Miami,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,30,0,No,,92.328
+Miami,NC,87,Oliver Bearman,Haas Ferrari,19,27,0,No,,92.68
+Miami,NC,7,Jack Doohan,Alpine Renault,14,0,0,No,,
+Emilia-Romagna,1,1,Max Verstappen,Red Bull Racing Honda RBPT,2,63,25,Yes,,77.988
+Emilia-Romagna,2,4,Lando Norris,McLaren Mercedes,4,63,18,No,6.109,78.311
+Emilia-Romagna,3,81,Oscar Piastri,McLaren Mercedes,1,63,15,No,12.956,78.894
+Emilia-Romagna,4,44,Lewis Hamilton,Ferrari,12,63,12,No,14.356,78.265
+Emilia-Romagna,5,23,Alexander Albon,Williams Mercedes,7,63,10,No,17.945,78.289
+Emilia-Romagna,6,16,Charles Leclerc,Ferrari,11,63,8,No,20.774,79.048
+Emilia-Romagna,7,63,George Russell,Mercedes,3,63,6,No,22.304,79.733
+Emilia-Romagna,8,55,Carlos Sainz,Williams Mercedes,6,63,4,No,22.898,79.836
+Emilia-Romagna,9,6,Isack Hadjar,Racing Bulls Honda RBPT,9,63,2,No,23.586,79.473
+Emilia-Romagna,10,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,20,63,1,No,26.446,80.039
+Emilia-Romagna,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,5,63,0,No,27.25,79.894
+Emilia-Romagna,12,27,Nico Hulkenberg,Kick Sauber Ferrari,17,63,0,No,30.296,80.401
+Emilia-Romagna,13,10,Pierre Gasly,Alpine Renault,10,63,0,No,31.424,80.398
+Emilia-Romagna,14,30,Liam Lawson,Racing Bulls Honda RBPT,15,63,0,No,32.511,80.501
+Emilia-Romagna,15,18,Lance Stroll,Aston Martin Aramco Mercedes,8,63,0,No,32.993,80.501
+Emilia-Romagna,16,43,Franco Colapinto,Alpine Renault,16,63,0,No,33.411,80.345
+Emilia-Romagna,17,87,Oliver Bearman,Haas Ferrari,19,63,0,No,33.808,79.521
+Emilia-Romagna,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,14,63,0,No,38.572,80.63
+Emilia-Romagna,NC,12,Kimi Antonelli,Mercedes,13,44,0,No,,80.62
+Emilia-Romagna,NC,31,Esteban Ocon,Haas Ferrari,18,27,0,No,,81.413
+Monaco,1,4,Lando Norris,McLaren Mercedes,1,78,25,Yes,,73.221
+Monaco,2,16,Charles Leclerc,Ferrari,2,78,18,No,3.131,74.055
+Monaco,3,81,Oscar Piastri,McLaren Mercedes,3,78,15,No,3.658,73.745
+Monaco,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,78,12,No,20.572,74.23
+Monaco,5,44,Lewis Hamilton,Ferrari,7,78,10,No,51.387,74.09
+Monaco,6,6,Isack Hadjar,Racing Bulls Honda RBPT,5,77,8,No,,75.981
+Monaco,7,31,Esteban Ocon,Haas Ferrari,8,77,6,No,,75.157
+Monaco,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,77,4,No,,75.321
+Monaco,9,23,Alexander Albon,Williams Mercedes,10,76,2,No,,74.597
+Monaco,10,55,Carlos Sainz,Williams Mercedes,11,76,1,No,,73.988
+Monaco,11,63,George Russell,Mercedes,14,76,0,No,,73.405
+Monaco,12,87,Oliver Bearman,Haas Ferrari,20,76,0,No,,74.855
+Monaco,13,43,Franco Colapinto,Alpine Renault,18,76,0,No,,75.298
+Monaco,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,76,0,No,,74.884
+Monaco,15,18,Lance Stroll,Aston Martin Aramco Mercedes,19,76,0,No,,74.877
+Monaco,16,27,Nico Hulkenberg,Kick Sauber Ferrari,13,76,0,No,,75.223
+Monaco,17,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,12,76,0,No,,74.913
+Monaco,18,12,Kimi Antonelli,Mercedes,15,75,0,No,,73.518
+Monaco,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,6,36,0,No,,75.593
+Monaco,NC,10,Pierre Gasly,Alpine Renault,17,7,0,No,,78.054
+Spain,1,81,Oscar Piastri,McLaren Mercedes,1,66,25,Yes,,75.743
+Spain,2,4,Lando Norris,McLaren Mercedes,2,66,18,No,2.471,76.187
+Spain,3,16,Charles Leclerc,Ferrari,7,66,15,No,10.455,77.259
+Spain,4,63,George Russell,Mercedes,4,66,12,No,11.359,77.244
+Spain,5,27,Nico Hulkenberg,Kick Sauber Ferrari,15,66,10,No,13.648,77.575
+Spain,6,44,Lewis Hamilton,Ferrari,5,66,8,No,15.508,77.706
+Spain,7,6,Isack Hadjar,Racing Bulls Honda RBPT,9,66,6,No,16.022,77.77
+Spain,8,10,Pierre Gasly,Alpine Renault,8,66,4,No,17.882,77.896
+Spain,9,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,66,2,No,21.564,78.128
+Spain,10,1,Max Verstappen,Red Bull Racing Honda RBPT,3,66,1,No,21.826,77.019
+Spain,11,30,Liam Lawson,Racing Bulls Honda RBPT,13,66,0,No,25.532,79.424
+Spain,12,5,Gabriel Bortoleto,Kick Sauber Ferrari,12,66,0,No,25.996,78.297
+Spain,13,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,19,66,0,No,28.822,77.998
+Spain,14,55,Carlos Sainz,Williams Mercedes,17,66,0,No,29.309,79.317
+Spain,15,43,Franco Colapinto,Alpine Renault,18,66,0,No,31.381,78.353
+Spain,16,31,Esteban Ocon,Haas Ferrari,16,66,0,No,32.197,78.624
+Spain,17,87,Oliver Bearman,Haas Ferrari,14,66,0,No,37.065,78.907
+Spain,NC,12,Kimi Antonelli,Mercedes,6,53,0,No,,78.255
+Spain,NC,23,Alexander Albon,Williams Mercedes,11,27,0,No,,80.508
+Canada,1,63,George Russell,Mercedes,1,70,25,Yes,,74.119
+Canada,2,1,Max Verstappen,Red Bull Racing Honda RBPT,2,70,18,No,0.228,74.287
+Canada,3,12,Kimi Antonelli,Mercedes,4,70,15,No,1.014,74.455
+Canada,4,81,Oscar Piastri,McLaren Mercedes,3,70,12,No,2.109,74.255
+Canada,5,16,Charles Leclerc,Ferrari,8,70,10,No,3.442,74.261
+Canada,6,44,Lewis Hamilton,Ferrari,5,70,8,No,10.713,74.805
+Canada,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,6,70,6,No,10.972,75.024
+Canada,8,27,Nico Hulkenberg,Kick Sauber Ferrari,11,70,4,No,15.364,75.372
+Canada,9,31,Esteban Ocon,Haas Ferrari,14,69,2,No,,74.593
+Canada,10,55,Carlos Sainz,Williams Mercedes,16,69,1,No,,74.389
+Canada,11,87,Oliver Bearman,Haas Ferrari,13,69,0,No,,75.397
+Canada,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,18,69,0,No,,75.358
+Canada,13,43,Franco Colapinto,Alpine Renault,10,69,0,No,,76.076
+Canada,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,15,69,0,No,,75.414
+Canada,15,10,Pierre Gasly,Alpine Renault,20,69,0,No,,74.993
+Canada,16,6,Isack Hadjar,Racing Bulls Honda RBPT,12,69,0,No,,76.292
+Canada,17,18,Lance Stroll,Aston Martin Aramco Mercedes,17,69,0,No,,74.902
+Canada,18,4,Lando Norris,McLaren Mercedes,7,66,0,No,,297.4
+Canada,NC,30,Liam Lawson,Racing Bulls Honda RBPT,19,53,0,No,,76.32
+Canada,NC,23,Alexander Albon,Williams Mercedes,9,46,0,No,,76.197
+Austria,1,4,Lando Norris,McLaren Mercedes,1,70,25,No,,68.272
+Austria,2,81,Oscar Piastri,McLaren Mercedes,3,70,18,Yes,2.695,67.924
+Austria,3,16,Charles Leclerc,Ferrari,2,70,15,No,19.82,68.765
+Austria,4,44,Lewis Hamilton,Ferrari,4,70,12,No,29.02,68.628
+Austria,5,63,George Russell,Mercedes,5,70,10,No,62.396,69.372
+Austria,6,30,Liam Lawson,Racing Bulls Honda RBPT,6,70,8,No,67.754,69.977
+Austria,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,11,69,6,No,,69.935
+Austria,8,5,Gabriel Bortoleto,Kick Sauber Ferrari,8,69,4,No,,69.247
+Austria,9,27,Nico Hulkenberg,Kick Sauber Ferrari,20,69,2,No,,69.459
+Austria,10,31,Esteban Ocon,Haas Ferrari,17,69,1,No,,69.55
+Austria,11,87,Oliver Bearman,Haas Ferrari,15,69,0,No,,69.96
+Austria,12,6,Isack Hadjar,Racing Bulls Honda RBPT,13,69,0,No,,70.204
+Austria,13,10,Pierre Gasly,Alpine Renault,10,69,0,No,,70.151
+Austria,14,18,Lance Stroll,Aston Martin Aramco Mercedes,16,69,0,No,,69.214
+Austria,15,43,Franco Colapinto,Alpine Renault,14,69,0,No,,69.621
+Austria,16,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,18,68,0,No,,69.802
+Austria,NC,23,Alexander Albon,Williams Mercedes,12,15,0,No,,70.641
+Austria,NC,1,Max Verstappen,Red Bull Racing Honda RBPT,7,0,0,No,,
+Austria,NC,12,Kimi Antonelli,Mercedes,9,0,0,No,,
+Austria,NC,55,Carlos Sainz,Williams Mercedes,19,0,0,No,,
+Great Britain,1,4,Lando Norris,McLaren Mercedes,3,52,25,No,,89.734
+Great Britain,2,81,Oscar Piastri,McLaren Mercedes,2,52,18,Yes,6.812,89.337
+Great Britain,3,27,Nico Hulkenberg,Kick Sauber Ferrari,19,52,15,No,34.742,90.933
+Great Britain,4,44,Lewis Hamilton,Ferrari,5,52,12,No,39.812,90.016
+Great Britain,5,1,Max Verstappen,Red Bull Racing Honda RBPT,1,52,10,No,56.781,90.179
+Great Britain,6,10,Pierre Gasly,Alpine Renault,8,52,8,No,59.857,90.751
+Great Britain,7,18,Lance Stroll,Aston Martin Aramco Mercedes,17,52,6,No,60.603,92.088
+Great Britain,8,23,Alexander Albon,Williams Mercedes,13,52,4,No,64.135,90.047
+Great Britain,9,14,Fernando Alonso,Aston Martin Aramco Mercedes,7,52,2,No,65.868,90.353
+Great Britain,10,63,George Russell,Mercedes,4,52,1,No,70.674,90.869
+Great Britain,11,87,Oliver Bearman,Haas Ferrari,18,52,0,No,72.095,90.921
+Great Britain,12,55,Carlos Sainz,Williams Mercedes,9,52,0,No,76.592,90.645
+Great Britain,13,31,Esteban Ocon,Haas Ferrari,14,52,0,No,77.301,90.818
+Great Britain,14,16,Charles Leclerc,Ferrari,6,52,0,No,84.477,90.819
+Great Britain,15,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,11,51,0,No,,90.873
+Great Britain,NC,12,Kimi Antonelli,Mercedes,10,23,0,No,,105.576
+Great Britain,NC,6,Isack Hadjar,Racing Bulls Honda RBPT,12,17,0,No,,101.705
+Great Britain,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,3,0,No,,136.121
+Great Britain,NC,30,Liam Lawson,Racing Bulls Honda RBPT,15,0,0,No,,
+Great Britain,NC,43,Franco Colapinto,Alpine Renault,20,0,0,No,,
+Belgium,1,81,Oscar Piastri,McLaren Mercedes,2,44,25,No,,105.706
+Belgium,2,4,Lando Norris,McLaren Mercedes,1,44,18,No,3.415,105.257
+Belgium,3,16,Charles Leclerc,Ferrari,3,44,15,No,20.185,106.174
+Belgium,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,44,12,No,21.731,106.096
+Belgium,5,63,George Russell,Mercedes,6,44,10,No,34.863,106.566
+Belgium,6,23,Alexander Albon,Williams Mercedes,5,44,8,No,39.926,106.813
+Belgium,7,44,Lewis Hamilton,Ferrari,18,44,6,No,40.679,106.534
+Belgium,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,44,4,No,52.033,106.649
+Belgium,9,5,Gabriel Bortoleto,Kick Sauber Ferrari,10,44,2,No,56.434,106.966
+Belgium,10,10,Pierre Gasly,Alpine Renault,13,44,1,No,72.714,107.177
+Belgium,11,87,Oliver Bearman,Haas Ferrari,12,44,0,No,73.145,106.709
+Belgium,12,27,Nico Hulkenberg,Kick Sauber Ferrari,14,44,0,No,73.628,105.068
+Belgium,13,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,7,44,0,No,75.395,107.241
+Belgium,14,18,Lance Stroll,Aston Martin Aramco Mercedes,16,44,0,No,79.831,107.212
+Belgium,15,31,Esteban Ocon,Haas Ferrari,11,44,0,No,86.063,106.744
+Belgium,16,12,Kimi Antonelli,Mercedes,19,44,0,Yes,86.721,104.861
+Belgium,17,14,Fernando Alonso,Aston Martin Aramco Mercedes,20,44,0,No,87.924,105.849
+Belgium,18,55,Carlos Sainz,Williams Mercedes,17,44,0,No,92.024,106.073
+Belgium,19,44,Franco Colapinto,Alpine Renault,15,44,0,No,95.25,106.104
+Belgium,20,6,Isack Hadjar,Racing Bulls Honda RBPT,8,43,0,No,,107.667
+Hungary,1,4,Lando Norris,McLaren Mercedes,3,70,25,No,,79.918
+Hungary,2,81,Oscar Piastri,McLaren Mercedes,2,70,18,No,0.698,79.412
+Hungary,3,63,George Russell,Mercedes,4,70,15,Yes,21.916,79.409
+Hungary,4,16,Charles Leclerc,Ferrari,1,70,12,No,42.56,80.44
+Hungary,5,14,Fernando Alonso,Aston Martin Aramco Mercedes,5,70,10,No,59.04,80.113
+Hungary,6,5,Gabriel Bortoleto,Kick Sauber Ferrari,7,70,8,No,66.169,80.705
+Hungary,7,18,Lance Stroll,Aston Martin Aramco Mercedes,6,70,6,No,68.174,80.708
+Hungary,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,70,4,No,69.451,80.457
+Hungary,9,1,Max Verstappen,Red Bull Racing Honda RBPT,8,70,2,No,72.645,79.576
+Hungary,10,12,Kimi Antonelli,Mercedes,15,69,1,No,,80.745
+Hungary,11,6,Isack Hadjar,Racing Bulls Honda RBPT,10,69,0,No,,80.802
+Hungary,12,44,Lewis Hamilton,Ferrari,12,69,0,No,,80.022
+Hungary,13,27,Nico Hulkenberg,Kick Sauber Ferrari,18,69,0,No,,80.013
+Hungary,14,55,Carlos Sainz,Williams Mercedes,13,69,0,No,,79.79
+Hungary,15,23,Alexander Albon,Williams Mercedes,19,69,0,No,,80.779
+Hungary,16,31,Esteban Ocon,Haas Ferrari,17,69,0,No,,81.916
+Hungary,17,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,20,69,0,No,,81.18
+Hungary,18,43,Franco Colapinto,Alpine Renault,14,69,0,No,,80.827
+Hungary,19,10,Pierre Gasly,Alpine Renault,16,69,0,No,,81.433
+Hungary,NC,87,Oliver Bearman,Haas Ferrari,11,48,0,No,,81.989
+Netherlands,1,81,Oscar Piastri,McLaren Mercedes,1,72,25,Yes,,72.271
+Netherlands,2,1,Max Verstappen,Red Bull Racing Honda RBPT,3,72,18,No,1.271,72.921
+Netherlands,3,6,Isack Hadjar,Racing Bulls Honda RBPT,4,72,15,No,3.233,73.327
+Netherlands,4,63,George Russell,Mercedes,5,72,12,No,5.654,73.728
+Netherlands,5,23,Alexander Albon,Williams Mercedes,15,72,10,No,6.327,73.687
+Netherlands,6,87,Oliver Bearman,Haas Ferrari,20,72,8,No,9.044,73.95
+Netherlands,7,18,Lance Stroll,Aston Martin Aramco Mercedes,19,72,6,No,9.497,73.822
+Netherlands,8,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,72,4,No,11.709,73.719
+Netherlands,9,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,12,72,2,No,13.597,74.354
+Netherlands,10,31,Esteban Ocon,Haas Ferrari,18,72,1,No,14.063,73.986
+Netherlands,11,43,Franco Colapinto,Alpine Renault,16,72,0,No,14.511,73.049
+Netherlands,12,30,Liam Lawson,Racing Bulls Honda RBPT,8,72,0,No,17.063,73.879
+Netherlands,13,55,Carlos Sainz,Williams Mercedes,9,72,0,No,17.376,73.808
+Netherlands,14,27,Nico Hulkenberg,Kick Sauber Ferrari,17,72,0,No,419.725,74.912
+Netherlands,15,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,72,0,No,21.565,74.307
+Netherlands,16,12,Kimi Antonelli,Mercedes,11,72,0,No,22.029,73.48
+Netherlands,17,10,Pierre Gasly,Alpine Renault,14,72,0,No,23.629,75.248
+Netherlands,18,4,Lando Norris,McLaren Mercedes,2,64,0,No,,72.379
+Netherlands,NC,16,Charles Leclerc,Ferrari,6,52,0,No,,74.557
+Netherlands,NC,44,Lewis Hamilton,Ferrari,7,22,0,No,,75.684
+Italy,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,53,25,No,,81.003
+Italy,2,4,Lando Norris,McLaren Mercedes,2,53,18,Yes,19.207,80.901
+Italy,3,81,Oscar Piastri,McLaren Mercedes,3,53,15,No,21.351,81.245
+Italy,4,16,Charles Leclerc,Ferrari,4,53,12,No,25.624,81.294
+Italy,5,63,George Russell,Mercedes,5,53,10,No,32.881,81.8
+Italy,6,44,Lewis Hamilton,Ferrari,10,53,8,No,37.449,81.546
+Italy,7,23,Alexander Albon,Williams Mercedes,14,53,6,No,50.537,81.368
+Italy,8,5,Gabriel Bortoleto,Kick Sauber Ferrari,7,53,4,No,58.484,82.139
+Italy,9,12,Kimi Antonelli,Mercedes,6,53,2,No,59.762,81.968
+Italy,10,6,Isack Hadjar,Racing Bulls Honda RBPT,19,53,1,No,63.891,82.133
+Italy,11,55,Carlos Sainz,Williams Mercedes,13,53,0,No,64.469,81.74
+Italy,12,87,Oliver Bearman,Haas Ferrari,11,53,0,No,79.288,81.82
+Italy,13,22,Yuki Tsunoda,Red Bull Racing Honda EBPT,9,53,0,No,80.701,82.712
+Italy,14,30,Liam Lawson,Racing Bulls Honda RBPT,18,53,0,No,82.351,82.777
+Italy,15,31,Esteban Ocon,Haas Ferrari,15,52,0,No,,82.892
+Italy,16,10,Pierre Gasly,Alpine Renault,20,52,0,No,,82.185
+Italy,17,43,Franco Colapinto,Alpine Renault,17,52,0,No,,82.239
+Italy,18,18,Lance Stroll,Aston Martin Aramco Mercedes,16,52,0,No,,82.164
+Italy,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,8,24,0,No,,83.757
+Italy,NC,27,Nico Hulkenberg,Kick Sauber Ferrari,12,0,0,No,,
+Azerbaijan,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,51,25,Yes,,103.388
+Azerbaijan,2,63,George Russell,Mercedes,5,51,18,No,14.609,103.754
+Azerbaijan,3,55,Carlos Sainz,Williams Mercedes,2,51,15,No,19.199,103.972
+Azerbaijan,4,12,Kimi Antonelli,Mercedes,4,51,12,No,21.76,104.091
+Azerbaijan,5,30,Liam Lawson,Racing Bulls Honda RBPT,3,51,10,No,33.29,104.531
+Azerbaijan,6,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,6,51,8,No,33.808,104.434
+Azerbaijan,7,4,Lando Norris,McLaren Mercedes,7,51,6,No,34.227,104.155
+Azerbaijan,8,44,Lewis Hamilton,Ferrari,12,51,4,No,36.31,103.977
+Azerbaijan,9,16,Charles Leclerc,Ferrari,10,51,2,No,36.774,104.274
+Azerbaijan,10,6,Isack Hadjar,Racing Bulls Honda RBPT,8,51,1,No,38.982,103.884
+Azerbaijan,11,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,51,0,No,67.606,104.93
+Azerbaijan,12,87,Oliver Bearman,Haas Ferrari,15,51,0,No,68.262,104.288
+Azerbaijan,13,23,Alexander Albon,Williams Mercedes,19,51,0,No,72.87,104.152
+Azerbaijan,14,31,Esteban Ocon,Haas Ferrari,20,51,0,No,77.58,105.388
+Azerbaijan,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,11,51,0,No,78.707,105.002
+Azerbaijan,16,27,Nico Hulkenberg,Kick Sauber Ferrari,17,51,0,No,80.237,104.37
+Azerbaijan,17,18,Lance Stroll,Aston Martin Aramco Mercedes,14,51,0,No,96.392,105.083
+Azerbaijan,18,10,Pierre Gasly,Alpine Renault,18,50,0,No,,105.492
+Azerbaijan,19,43,Franco Colapinto,Alpine Renault,16,50,0,No,,106.055
+Azerbaijan,NC,81,Oscar Piastri,McLaren Mercedes,9,0,0,No,,
+Singapore,1,63,George Russell,Mercedes,1,62,25,No,,95.676
+Singapore,2,1,Max Verstappen,Red Bull Racing Honda RBPT,2,62,18,No,5.43,95.649
+Singapore,3,4,Lando Norris,McLaren Mercedes,5,62,15,No,6.066,95.555
+Singapore,4,81,Oscar Piastri,McLaren Mercedes,3,62,12,No,8.146,95.408
+Singapore,5,12,Kimi Antonelli,Mercedes,4,62,10,No,33.681,95.303
+Singapore,6,16,Charles Leclerc,Ferrari,7,62,8,No,45.996,95.983
+Singapore,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,62,6,No,80.667,95.862
+Singapore,8,44,Lewis Hamilton,Ferrari,6,62,4,Yes,85.251,93.808
+Singapore,9,87,Oliver Bearman,Haas Ferrari,9,62,2,No,93.527,96.201
+Singapore,10,55,Carlos Sainz,Williams Mercedes,18,62,1,No,,94.963
+Singapore,11,6,Isack Hadjar,Racing Bulls Honda RBPT,8,61,0,No,,96.938
+Singapore,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,13,61,0,No,,96.831
+Singapore,13,18,Lance Stroll,Aston Martin Aramco Mercedes,15,61,0,No,,95.851
+Singapore,14,23,Alexander Albon,Williams Mercedes,20,61,0,No,,95.648
+Singapore,15,30,Liam Lawson,Racing Bulls Honda RBPT,12,61,0,No,,95.641
+Singapore,16,43,Franco Colapinto,Alpine Renault,16,61,0,No,,97.182
+Singapore,17,5,Gabriel Bortoleto,Kick Sauber Ferrari,14,61,0,No,,97.126
+Singapore,18,31,Esteban Ocon,Haas Ferrari,17,61,0,No,,96.646
+Singapore,19,10,Pierre Gasly,Alpine Renault,19,61,0,No,,94.573
+Singapore,20,27,Nico Hulkenberg,Kick Sauber Ferrari,11,61,0,No,,95.404
